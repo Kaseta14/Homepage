@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+            <script>
+                document.addEventListener("DOMContentLoaded" , ()=> {
+                const btn = document.querySelector("#jumpBtn");
+                btn.addEventListener("click", () => {
+                    btn.style.transition = "transform 0.3s";
+                    btn.style.transform = "translateY(-10px)";
+                    setTimeout(() => btn.style.transform = "translateY(0)", 300);
+                    setTimeout(() => window.location.href = "./about.html", 350);
+                });
+                });
+            </script>
+        <link href="styles.css" rel="stylesheet">
+        <title>My Webpage</title>
+    </head>
+
+    <body>
+        <div class="header">
+            <ul class="row-list">
+                <li><a href="./index.html" class="nav-link jump">Home</a></li>
+                <li><a href="./about.html" class="nav-link jump">About</a></li>
+                <li><a href="./projects.html" class="nav-link jump">Projects</a></li>
+                <li><a href="./contact.html" class="nav-link jump">Contact</a></li>
+            </ul>
+
+        </div>
+        <main>
+            <section>
+                <div class="container col-xxl-8 px-4 py-5">
+                    <hr>
+                    <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+                        <div class="col-10 col-sm-8 col-lg-6">
+                            <img src="photo.png" class="d-block mx-lg-auto img-fluid circle-photo"
+                                alt="Bootstrap Themes" width="182" height="230" loading="lazy">
+                        </div>
+                        <div class="col-lg-6">
+                            <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Hi! I'm Vadym Tymchenko</h1>
+                            <p class="lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                                commodo consequat.
+                                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                                nulla pariatur.
+                                Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt
+                                mollit anim id est laborum.
+                            </p>
+                                <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                                <button id="jumpBtn" type="button" class="btn btn-dark btn-lg px-4 me-md-2">More about me:</button>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+                <section class="container px-4 py-5" id="featured-3">
+                    <h2 class="pb-2 border-bottom">Technologies</h2>
+                    <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+                        <div class="feature col">
+                            <img src="c.svg" class="tech-img" alt="C language icon">
+                            <p>Paragraph of text beneath the heading to explain the heading. We'll add onto it with
+                                another sentence and probably just keep going until we run out of words.</p>
+                        </div>
+                        <div class="feature col">
+                            <img src="sql.svg" class="tech-img" alt="SQL icon">
+                            <p>Paragraph of text beneath the heading to explain the heading. We'll add onto it with
+                                another sentence and probably just keep going until we run out of words.</p>
+                        </div>
+                        <div class="feature col">
+                            <img src="python.svg" class="tech-img" alt="Python icon">
+                            <p>Paragraph of text beneath the heading to explain the heading. We'll add onto it with
+                                another sentence and probably just keep going until we run out of words.</p>
+                        </div>
+                    </div>
+                </section>
+
+            </section>
+        </main>
+
+    </body>
+
+</html>

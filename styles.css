@@ -1,0 +1,59 @@
+.header {
+
+    text-align:center;
+    margin-bottom: 2rem;
+    padding: 2rem 1rem;
+}
+h1 {
+    color: black;
+    font-family: 'Montserrat', sans-serif;
+}
+body {
+    background-color: white;
+
+}
+.row-list {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+}
+.row-list li {
+    margin-right: 16px;
+    color: black;
+    font-weight: bold;
+}
+
+
+.circle-photo{
+    border-radius: 50%;
+}
+
+.jump {
+  display: inline-block;
+  transition: transform 0.2s ease; /* плавний рух */
+}
+
+.jump:hover {
+  transform: translateY(-4px); /* піднімає текст вгору на 4px */
+}
+hr {
+  margin-top: -90px;
+  margin-bottom: 10px;
+}
+
+.tech-img {
+  width: 50px;
+  height: 50px;
+  transition: transform 0.3s ease; /* плавна анімація */
+
+  margin-bottom: 20px;
+}
+
+.tech-img:hover {
+  transform: translateY(-8px) scale(1.1); /* підстрибування і легке збільшення */
+}
+.feature.col {
+    text-align:left;
+}
